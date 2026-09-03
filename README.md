@@ -8,13 +8,11 @@
 
 ## O problema
 
-Publicas o mesmo link no Instagram, mandas por e-mail, colas no WhatsApp — e no fim olhas para um número total de cliques sem contexto nenhum. Isso não é analytics, é contar ao acaso.
+Você publica o mesmo link no Instagram, manda por e-mail e cola no WhatsApp. No fim olha para um total de cliques sem contexto nenhum e fica adivinhando de onde veio o resultado.
 
-Quando não sabes a origem dos cliques, não sabes o que está a funcionar, onde investir mais tempo, nem o que parar de fazer.
+Sem saber a origem dos cliques, você não sabe o que está funcionando, onde investir mais tempo, nem o que parar de fazer.
 
-## O que construí
-
-**Watson — a IA que cobre o ciclo de vida do link**
+## Watson, a IA que cobre o ciclo de vida do link
 
 | Fase | O que o Watson faz |
 |---|---|
@@ -22,26 +20,34 @@ Quando não sabes a origem dos cliques, não sabes o que está a funcionar, onde
 | Depois de criado | Sugere os canais de distribuição com base na campanha, no link e nos UTMs |
 | Durante a campanha | Lê CPC, ROI e conversões e sugere continuar, pausar ou testar um link novo |
 
-**O resto da plataforma**
+Da URL colada ao link pronto: 3 passos, cerca de 90 segundos.
 
-- Links curtos com marca própria e domínios personalizados
+## O resto da plataforma
+
+- Links curtos com a marca do cliente e domínios personalizados
 - Analytics em tempo real por canal, campanha e origem
 - Rastreamento de conversões integrado
-- QR codes automáticos
-- Export CSV, Excel e PDF
+- QR codes automáticos e personalizáveis
+- Dashboard único com links, analytics e conversões no mesmo lugar
+- Integração com Google Analytics
+- Exportação em CSV, Excel e PDF
 - Criação de campanha completa em menos de 2 minutos
 
 ## Onde se posiciona
 
-O Google Analytics mede mas não cria links. O Bitly cria links curtos genéricos e conta cliques. O Sourmize gera os UTMs com IA, cria o link com a marca do cliente e junta links, analytics e conversões no mesmo painel.
+O Google Analytics mede, mas não cria links. O Bitly cria links curtos genéricos e conta cliques, com domínio próprio só nos planos premium. O Sourmize gera os UTMs com IA, cria o link com a marca do cliente e junta links, analytics e conversões no mesmo painel, com domínio personalizado já no plano de entrada.
+
+## Modelo
+
+Planos Starter e Pro, a partir de €9/mês, com domínio personalizado já no Starter. O suporte é por WhatsApp, comigo.
 
 ## Stack
 
 `Next.js` `PostgreSQL` `OpenAI`
 
-## O meu papel
+## Meu papel
 
-Produto, UX, arquitetura, implementação e deploy. Solo, do zero a produção.
+Produto, UX, arquitetura, implementação e deploy. Sozinho, do zero até produção.
 
 ---
 
